@@ -1,0 +1,213 @@
+/* 기본 스타일 */
+body {
+    font-family: 'Noto Sans KR', sans-serif;
+    background: linear-gradient(to right, #3A59FF 33.33%, white 33.33%);
+    height: 100vh;
+    margin: 0;
+    color: #111827;
+}
+
+/* 제목 스타일 */
+h1 {
+    font-size: 3rem;
+    margin: 0;
+}
+
+h3 {
+    font-size: 1rem;
+    margin: 0;
+}
+
+header {
+    padding-left: 5%;
+    margin-left: 10px; /* 헤더 전체 왼쪽 여백 추가 */
+}
+
+.title {
+    font-size: 3rem;
+    font-weight: bold; /* 글씨 굵게 설정 */
+    color: rgb(255, 255, 255);
+    margin-left: 3%;
+}
+
+.subtitle {
+    font-size: 1.5rem;
+    font-weight: bold; /* 글씨 굵게 설정 */
+    color: rgb(255, 255, 255);
+    margin-left: 8%;
+}
+
+.minititle {
+    margin-left: 8%;
+}
+
+/* 아이패드 스타일 */
+.ipad {
+    background-image: url('../image/ipad2.png'); /* ipad 배경 이미지 */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center; /* 내부 요소를 가로 중앙 정렬 */
+    align-items: center; /* 내부 요소를 세로 중앙 정렬 */
+    width: calc(750px * 1.5); /* 가로 크기 1.5배 */
+    height: calc(541px * 1.5); /* 세로 크기 1.5배 */
+
+    margin: 20px auto 0; /* 상단 여백을 20px로 설정 */
+}
+
+
+.ipad2 {
+    background-color: rgba(255, 255, 255); /* 내부 화면 투명 */
+    border-radius: 3%; /* 모서리를 둥글게 */
+    width: calc(750px * 1.5 * 0.9); /* `ipad` 너비의 96.6% */
+    height: calc(541px * 1.5 * 0.85); /* `ipad` 높이의 95% */
+}
+
+/* 채팅 메시지 컨테이너 */
+#chat-container {
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    padding: 15px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-family: 'Noto Sans KR', sans-serif; /* 폰트 설정 */
+    font-size: 16px;
+    color: #111827;
+}
+
+/* 기본 메시지 스타일 */
+.message {
+    max-width: 80%;
+    min-width: 1px;
+    padding: 10px 15px;
+    border-radius: 20px;
+    font-size: 16px;
+    line-height: 1.5;
+    font-family: 'Noto Sans KR', sans-serif; /* 폰트 설정 */
+    word-wrap: break-word;
+    color: #111827;
+}
+
+.user-message {
+    font-family: 'Noto Sans KR', sans-serif;
+    align-self: flex-end;
+    background-color: #007bff;
+    color: white;
+    border-bottom-right-radius: 0;
+}
+
+.bot-message {
+    font-family: 'Noto Sans KR', sans-serif;
+    align-self: flex-start;
+    background-color: #e0e0e0;
+    color: black;
+    border-bottom-left-radius: 0;
+}
+
+pre {
+    font-family: 'Noto Sans KR', sans-serif !important; /* 강제로 Noto Sans KR 폰트 적용, Tailwind CSS 플러그인보다 우선으로 해야함 */
+    font-size: 16px;
+    line-height: 1.5;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+}
+
+/* 입력 필드 스타일 */
+input[type="text"] {
+    flex: 1;
+    height: 40px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+button {
+    width: 20%;
+    height: 40px;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #007bff;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+/* 버튼 컨테이너 */
+.link {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-top: 20px;
+    margin-left: 3%;
+    gap: 10px;
+}
+
+.btn {
+    width: 28%;
+    height: 50px;
+    padding: 0;
+    background-color: #ffffff;
+    color: rgb(0, 0, 0);
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn:hover {
+    background-color: #d3d3d3;
+}
+
+/* 이미지 배경 */
+.image-background1 {
+    background-image: url('../image/남산타워.jfif');
+    background-size: cover;
+    background-position: center;
+}
+
+.image-background2 {
+    background-image: url('../image/광안리.jfif');
+    background-size: cover;
+    background-position: center;
+}
+
+#loading-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: none; /* 초기 상태에서 숨김 */
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.loading-spinner {
+    border: 8px solid #f3f3f3;
+    border-top: 8px solid #007bff;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.hidden {
+    display: none;
+}
